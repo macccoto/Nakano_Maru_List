@@ -1,0 +1,655 @@
+{
+  "artist": "Nakanoまる",
+  "updated_at": "2026-04",
+  "albums": [
+    {
+      "album_title": "One Take / Nakanoまる",
+      "release_date": "2014/2016",
+      "release_type": "自主制作CD / Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "赤い口紅",
+          "youtube_url": null,
+          "notes": "Wikipediaでは2014年『One Take』収録、TuneCoreアーティストページでは2016年シングルとして掲載。"
+        }
+      ]
+    },
+    {
+      "album_title": "One Take",
+      "release_date": "2014",
+      "release_type": "自主制作CD",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "さよなら",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "ナミダ",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "はんぶんこ（原題: 半分子）",
+          "youtube_url": "https://www.youtube.com/watch?v=8OiV8na6Wes",
+          "notes": "Wikipedia注記では『半分子』が後に『はんぶんこ』へ改題。"
+        }
+      ]
+    },
+    {
+      "album_title": "Nakanoまる",
+      "release_date": "2016",
+      "release_type": "自主制作CD",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "青",
+          "youtube_url": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "sunny",
+      "release_date": "2016",
+      "release_type": "自主制作CD",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "サマーガール",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "風をうけて",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "空飛ぶ金魚",
+          "youtube_url": null,
+          "notes": "WikipediaではMV制作の記載あり（現在は非公開）。"
+        }
+      ]
+    },
+    {
+      "album_title": "MOM",
+      "release_date": "2017-11-08",
+      "release_type": "Full Album",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "笑う女の子",
+          "youtube_url": "https://www.youtube.com/watch?v=ZnasXUtcM-w",
+          "notes": null
+        },
+        {
+          "song_title": "恋",
+          "youtube_url": "https://www.youtube.com/shorts/THxELr6W-OQ",
+          "notes": null
+        },
+        {
+          "song_title": "恋をした",
+          "youtube_url": "https://www.youtube.com/shorts/TOXw2D4WLXA",
+          "notes": null
+        },
+        {
+          "song_title": "猫にかまけて",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "よかった",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "からっぽ",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "メルヘンチックじゃない",
+          "youtube_url": "https://www.youtube.com/watch?v=RxQ4Kszof3w",
+          "notes": null
+        },
+        {
+          "song_title": "やさしい",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "いい日",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "エンドロール",
+          "youtube_url": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『ドキ死』",
+      "release_date": "2018-12-27",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "ドキ死",
+          "youtube_url": "https://www.youtube.com/watch?v=4jWHDQblaaY",
+          "notes": "のちに『WOW』『LOVE LOVE LOVE』にも収録。"
+        }
+      ]
+    },
+    {
+      "album_title": "Single『とっても明るい未来』",
+      "release_date": "2019-03-22",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "とっても明るい未来",
+          "youtube_url": "https://www.youtube.com/watch?v=c5Xhr2vtC-I",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "WOW",
+      "release_date": "2019-08-28",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "QU",
+          "youtube_url": "https://www.youtube.com/watch?v=7fOZq7ASdpc",
+          "notes": null
+        },
+        {
+          "song_title": "いかのお寿司",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "俺たち、クズ人間",
+          "youtube_url": "https://www.youtube.com/watch?v=YBz6o1vMjF4",
+          "notes": null
+        },
+        {
+          "song_title": "喧嘩",
+          "youtube_url": "https://www.youtube.com/watch?v=vafsExi_wNc",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "あの娘とわたしとあの子",
+      "release_date": "2020-04-15",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "ここ",
+          "youtube_url": "https://www.youtube.com/watch?v=UfZzIh8h_xw",
+          "notes": null
+        },
+        {
+          "song_title": "はっぴぃえんどでサヨナラ",
+          "youtube_url": "https://www.youtube.com/watch?v=NZWGNSwHWck",
+          "notes": null
+        },
+        {
+          "song_title": "またね",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "女の子の裏工作",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "go back to the moon",
+          "youtube_url": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『ITOSHIMA』",
+      "release_date": "2020-05-24",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "ITOSHIMA",
+          "youtube_url": "https://www.youtube.com/watch?v=deH7AlBcv9Y",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『君はLucky Boy Friend』",
+      "release_date": "2020-07-15",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "君はLucky Boy Friend",
+          "youtube_url": "https://www.youtube.com/watch?v=L7AlQ1gaIFU",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Yellow in Summer",
+      "release_date": "2020-08-19",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "夏のしわざ",
+          "youtube_url": "https://www.youtube.com/watch?v=lw5ZytTBPho",
+          "notes": null
+        },
+        {
+          "song_title": "海岸沿いにて",
+          "youtube_url": "https://www.youtube.com/watch?v=_O_FOD7LKRU",
+          "notes": null
+        },
+        {
+          "song_title": "Swimmer",
+          "youtube_url": "https://www.youtube.com/watch?v=VGcEH-q6YXs",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "LOVE LOVE LOVE",
+      "release_date": "2020-11-22",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "LOVE is SEA",
+          "youtube_url": "https://www.youtube.com/watch?v=GK0cNXopYDs",
+          "notes": null
+        },
+        {
+          "song_title": "Daisy",
+          "youtube_url": "https://www.youtube.com/watch?v=_ZKqx-oHNyc",
+          "notes": null
+        },
+        {
+          "song_title": "LOVE LOVE LOVE",
+          "youtube_url": "https://www.youtube.com/watch?v=t4f1qizWXso",
+          "notes": null
+        },
+        {
+          "song_title": "DOKIDOKI",
+          "youtube_url": "https://www.youtube.com/watch?v=8M45ZLeM9S8",
+          "notes": null
+        },
+        {
+          "song_title": "愛は日曜日",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "爽やか山下くん",
+          "youtube_url": "https://www.youtube.com/watch?v=3uhZ7yed5_Y",
+          "notes": "映画『ドキ死』劇中歌。"
+        }
+      ]
+    },
+    {
+      "album_title": "ひるまの星",
+      "release_date": "2023-05-24",
+      "release_type": "Full Album",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "アリス",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "imi",
+          "youtube_url": "https://www.youtube.com/watch?v=RFv2bmVnjL4",
+          "notes": null
+        },
+        {
+          "song_title": "G○d",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "DSP",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "ヒステリックちゃん",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "流星群",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "笑い話",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "きらい",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "ナツい",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "夢の中",
+          "youtube_url": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『エニナル』",
+      "release_date": "2023-02-08",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "エニナル",
+          "youtube_url": "https://www.youtube.com/watch?v=flNKsfsnqLE",
+          "notes": "SENSAで2023-02-08配信開始を確認。YouTube検索では音源ページ（eninal）を確認。"
+        }
+      ]
+    },
+    {
+      "album_title": "PUMP / Single『最高の友達』",
+      "release_date": "2024-05-24 / 2024",
+      "release_type": "Album / Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "最高の友達",
+          "youtube_url": "https://www.youtube.com/watch?v=TyJDV4zy3uc",
+          "notes": "TuneCoreアーティストページでは2024年シングルとしても掲載。"
+        }
+      ]
+    },
+    {
+      "album_title": "PUMP",
+      "release_date": "2024-05-24",
+      "release_type": "Album",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "青い春黄色い夏赤い秋白い冬",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "ハローハローXXX",
+          "youtube_url": "https://www.youtube.com/watch?v=m0crR0NMDqM",
+          "notes": null
+        },
+        {
+          "song_title": "ぼんじり",
+          "youtube_url": "https://www.youtube.com/watch?v=2SYu-XW6C-k",
+          "notes": null
+        },
+        {
+          "song_title": "ハートは燃えているぞ！",
+          "youtube_url": "https://www.youtube.com/watch?v=vPAzbvDCq_U",
+          "notes": null
+        },
+        {
+          "song_title": "ポテチとコーラ",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "でもやるんだよ、シンデレラ",
+          "youtube_url": null,
+          "notes": null
+        },
+        {
+          "song_title": "パンジーKISS",
+          "youtube_url": null,
+          "notes": "Wikipediaの『その他の楽曲』にも記載。"
+        }
+      ]
+    },
+    {
+      "album_title": "Single『かわいいダンス』",
+      "release_date": "2024-07-31",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "かわいいダンス",
+          "youtube_url": "https://www.youtube.com/watch?v=4TfgJYk_3GQ",
+          "notes": "SENSAで2024-07-31リリースを確認。検索でWeekendVDC版URLを確認。"
+        }
+      ]
+    },
+    {
+      "album_title": "Single『ヘルシー・ポリシー・ベイビー』",
+      "release_date": "2024-10-23",
+      "release_type": "Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "ヘルシー・ポリシー・ベイビー",
+          "youtube_url": "https://music.youtube.com/playlist?cId=d3d58fd7-4c47-11e6-9fd0-066c3e7a8751&lId=3a5e0744-b958-4b32-9364-5f10052e79de&list=OLAK5uy_lPpgK6ehv4st3F1zcIRZuZXGeBdTpnGIQ&src=Linkfire",
+          "notes": "SENSAで2024-10-23リリースを確認。通常YouTube動画URLは未特定、YouTube Musicの配信ページを記載。"
+        }
+      ]
+    },
+    {
+      "album_title": "PURE / Single『赤いバラ (feat. 我々104)』",
+      "release_date": "2025-05-05 / 2025",
+      "release_type": "Album / Single",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "赤いバラ feat.我々104",
+          "youtube_url": "https://www.youtube.com/watch?v=cIELS8yzJy4",
+          "notes": "TuneCoreアーティストページでは2025年シングルとしても掲載。"
+        }
+      ]
+    },
+    {
+      "album_title": "PURE",
+      "release_date": "2025-05-05",
+      "release_type": "Album",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "はないちもんめ",
+          "youtube_url": "https://www.youtube.com/watch?v=j0bJIV4Sey8",
+          "notes": "LINE MUSICではRemix表記を確認。"
+        },
+        {
+          "song_title": "笑わない女の子",
+          "youtube_url": "https://www.youtube.com/watch?v=LPIkYBsIA-o",
+          "notes": "LINE MUSICではRemix表記を確認。"
+        },
+        {
+          "song_title": "ラズベリー",
+          "youtube_url": "https://www.youtube.com/watch?v=o-FC_0-k1R4",
+          "notes": "LINE MUSICではRemix表記を確認。"
+        },
+        {
+          "song_title": "何者",
+          "youtube_url": "https://www.youtube.com/watch?v=Xh4t3KC_W6A",
+          "notes": null
+        },
+        {
+          "song_title": "good good morning",
+          "youtube_url": null,
+          "notes": "YouTubeではPURE公式プレイリスト内掲載は確認したが、個別URLはCSV作成時点で未特定。"
+        },
+        {
+          "song_title": "ムニムニ feat. 我々104",
+          "youtube_url": "https://www.youtube.com/watch?v=LdikRAzzCXI",
+          "notes": "LINE MUSICではRemix表記版も確認。"
+        }
+      ]
+    },
+    {
+      "album_title": "LUCKY NUMBER",
+      "release_date": "2025-08-27",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "朝だ！",
+          "youtube_url": "https://www.youtube.com/watch?v=SpW3Sl73MYk",
+          "notes": null
+        },
+        {
+          "song_title": "涙のロマンス",
+          "youtube_url": "https://www.youtube.com/watch?v=2bKtUuRkx7s",
+          "notes": null
+        },
+        {
+          "song_title": "LUCKY FUTURE",
+          "youtube_url": "https://www.youtube.com/watch?v=miQjjxzOs8I",
+          "notes": null
+        },
+        {
+          "song_title": "Pal.",
+          "youtube_url": "https://www.youtube.com/watch?v=vwL7gfdBuFA",
+          "notes": null
+        },
+        {
+          "song_title": "Early Summer",
+          "youtube_url": "https://www.youtube.com/watch?v=zcCLi-reCY4",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『メリーはイカれてる！』 / 燦燦",
+      "release_date": "2025-12-10 / 2026-02-04",
+      "release_type": "Single / EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "メリーはイカれてる！",
+          "youtube_url": "https://www.youtube.com/watch?v=YbMhUydIaw4",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "Single『燃えているオレンジ』 / 燦燦",
+      "release_date": "2026-01-28 / 2026-02-04",
+      "release_type": "Single / EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "燃えているオレンジ",
+          "youtube_url": "https://www.youtube.com/watch?v=8q6WTWvjbHI",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "燦燦",
+      "release_date": "2026-02-04",
+      "release_type": "EP",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "回るお寿司",
+          "youtube_url": "https://www.youtube.com/watch?v=36Ch_NMaq9g",
+          "notes": null
+        },
+        {
+          "song_title": "ライカ",
+          "youtube_url": "https://www.youtube.com/watch?v=tutule1N0ro",
+          "notes": null
+        },
+        {
+          "song_title": "No No No",
+          "youtube_url": "https://www.youtube.com/watch?v=6AxhoG2Ss4s",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "album_title": "アコギガール",
+      "release_date": null,
+      "release_type": "YouTube appearance",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "アコギガール #83『 Nakanoまる / サマーガール 』",
+          "youtube_url": "https://www.youtube.com/watch?v=7qvD9o9fJvk",
+          "notes": "Web検索で直接確認。"
+        },
+        {
+          "song_title": "アコギガール #86『 Nakanoまる・天邑・KOYUKI 楽曲総集編 』",
+          "youtube_url": "https://www.youtube.com/watch?v=tYrk0qa7mOo",
+          "notes": "Web検索で直接確認。"
+        },
+        {
+          "song_title": "アコギガール #105【 Nakanoまる 】1月30日(土) 高円寺U-hAにてワンマンライブ開催決定！",
+          "youtube_url": "https://www.youtube.com/watch?v=tWzmBs2aI1c",
+          "notes": "Web検索で直接確認。"
+        },
+        {
+          "song_title": "アコギガール #133【 Nakanoまる 】 \"ミスiD 2017\" オーディション挑戦中！",
+          "youtube_url": "https://www.youtube.com/watch?v=XMBDQI6OYxg",
+          "notes": "Web検索で直接確認。"
+        }
+      ]
+    },
+    {
+      "album_title": "イクゼ、バンド天国!!",
+      "release_date": null,
+      "release_type": "YouTube appearance",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "イク天【バトル11】Nakanoまる vs モイステ（3戦目） 《12月16日O.A.》",
+          "youtube_url": "https://www.youtube.com/watch?v=ILRi7gv7yvg",
+          "notes": "Web検索で直接確認。"
+        },
+        {
+          "song_title": "イク天【バトル12】玉手初美 vs Nakanoまる（2戦目） 《12月16日O.A.》",
+          "youtube_url": "https://www.youtube.com/watch?v=Z_oN4nHZOwc",
+          "notes": "Web検索で直接確認。"
+        }
+      ]
+    },
+    {
+      "album_title": "PA！PA！PA！PA！パイナップリン！",
+      "release_date": null,
+      "release_type": "YouTube appearance",
+      "cover_image_url": null,
+      "songs": [
+        {
+          "song_title": "PA！PA！PA！PA！パイナップリン！2018年4月11日 放送回",
+          "youtube_url": "https://www.youtube.com/watch?v=FaoWsHEiBLw",
+          "notes": "検索結果の説明文にNakanoまるの記載を確認。"
+        }
+      ]
+    }
+  ]
+}
